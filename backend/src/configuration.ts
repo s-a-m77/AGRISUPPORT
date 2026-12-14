@@ -2,11 +2,9 @@ export default () => ({
   nodeEnv: process.env.NODE_ENV,
   port: Number.parseInt(process.env.PORT!, 10),
   database: {
-    host: process.env.DATABASE_HOST!,
-    port: Number.parseInt(process.env.DATABASE_PORT!, 10),
-    username: process.env.DATABASE_USER!,
-    password: process.env.DATABASE_PASSWORD!,
-    name: process.env.DATABASE_NAME!,
+    
+  url: process.env.DATABASE_URL!,
+
   },
   frontendUrl: process.env.FRONTEND_URL!,
   jwtSecret: process.env.JWT_SECRET!,
