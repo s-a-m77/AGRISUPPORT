@@ -6,7 +6,7 @@ export default () => ({
   url: process.env.DATABASE_URL!,
 
   },
-  frontendUrl: process.env.FRONTEND_URL!,
+  frontendUrl:  process.env.FRONTEND_URL ?? "http://localhost:5173",
   jwtSecret: process.env.JWT_SECRET!,
   geminiApiKey: process.env.GEMINI_API_KEY?.trim(),
   geminiModel: process.env.GEMINI_MODEL?.trim() || "gemini-2.5-flash",
